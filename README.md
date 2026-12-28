@@ -2,7 +2,7 @@
 
 # 林家齊｜前端工程師，可全端開發
 
-以 **Angular 19 + TypeScript** 為主力，也能用 **Vue 3**、**React 19** 獨立完成專案，並具備 **ASP.NET Core** 與 **Spring Boot** 後端實作能力。
+以 **Angular 19 / Vue 3 + TypeScript** 開發前端，也能用 **React 19** 獨立完成專案，並具備 **ASP.NET Core** 與 **Spring Boot** 後端實作能力。
 專注在點餐、POS、進銷存這類多角色流程的系統。
 
 **求職中**：前端/全端工程師｜高雄、台北、新北、台中或遠端｜錄取後一週可上班
